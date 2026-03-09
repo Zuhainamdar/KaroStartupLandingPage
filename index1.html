@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Karo Pitch</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f7fb;
+color:#333;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav h2{
+color:#2563EB;
+}
+
+nav button{
+background:#2563EB;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+transition:0.2s;
+}
+
+nav button:hover{
+transform:scale(1.05);
+}
+
+/* Hero */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:linear-gradient(120deg,#2563EB,#4F8CFF);
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+max-width:600px;
+margin:auto;
+}
+
+.hero button{
+margin-top:25px;
+padding:12px 25px;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+margin-right:10px;
+transition:0.2s;
+}
+
+.hero button:hover{
+transform:scale(1.05);
+}
+
+.btn1{
+background:white;
+color:#2563EB;
+}
+
+.btn2{
+background:#FFD700;
+}
+
+/* Sections */
+
+section{
+padding:80px 10%;
+text-align:center;
+}
+
+section h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+/* Cards */
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Steps */
+
+.steps{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+.step{
+background:white;
+padding:25px;
+width:200px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.step i{
+font-size:30px;
+color:#2563EB;
+margin-bottom:10px;
+}
+
+/* CTA */
+
+.cta{
+background:#2563EB;
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+.cta button{
+padding:12px 25px;
+border:none;
+border-radius:6px;
+margin:10px;
+cursor:pointer;
+transition:0.2s;
+}
+
+.cta button:hover{
+transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+<h2>Karo Pitch</h2>
+<button>Apply Now</button>
+</nav>
+
+<!-- Hero Section -->
+
+<div class="hero">
+
+<h1>Pitch Your Startup to India's Top Investors</h1>
+
+<p>
+Karo Pitch is a platform where founders across India can pitch their startups and raise funding from investors.
+</p>
+
+<button class="btn1">Apply to Pitch</button>
+<button class="btn2">Explore Startups</button>
+
+</div>
+
+<!-- About -->
+
+<section>
+
+<h2>About Karo Pitch</h2>
+
+<p>
+Karo Pitch connects early stage founders with investors. Many entrepreneurs build amazing businesses but lack access to investors and mentorship. This platform allows founders to showcase their startups and raise funding.
+</p>
+
+</section>
+
+<!-- How It Works -->
+
+<section>
+
+<h2>How It Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<i class="fa-solid fa-file"></i>
+<h3>Apply</h3>
+<p>Apply with your pitch deck</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-check-circle"></i>
+<h3>Shortlisted</h3>
+<p>Get shortlisted by KaroStartup</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-microphone"></i>
+<h3>Pitch</h3>
+<p>Pitch live to investors</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-chart-line"></i>
+<h3>Grow</h3>
+<p>Raise funding and scale</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Who Can Apply -->
+
+<section>
+
+<h2>Who Can Apply</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>D2C Brands</h3>
+<p>Direct to consumer startups building strong brands.</p>
+</div>
+
+<div class="card">
+<h3>SaaS Startups</h3>
+<p>Technology companies creating scalable software.</p>
+</div>
+
+<div class="card">
+<h3>MSMEs</h3>
+<p>Small and medium businesses looking to grow.</p>
+</div>
+
+<div class="card">
+<h3>Manufacturing</h3>
+<p>Product startups building innovative solutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Featured Startups -->
+
+<section>
+
+<h2>Featured Startups</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>GreenBite</h3>
+<p>D2C healthy snack brand.</p>
+</div>
+
+<div class="card">
+<h3>EduSpark</h3>
+<p>AI powered learning platform.</p>
+</div>
+
+<div class="card">
+<h3>FarmLink</h3>
+<p>AgriTech connecting farmers to markets.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- About KaroStartup -->
+
+<section>
+
+<h2>About KaroStartup</h2>
+
+<p>
+KaroStartup is a startup media platform that shares inspiring founder stories and helps entrepreneurs learn and grow.
+</p>
+
+</section>
+
+<!-- Final CTA -->
+
+<div class="cta">
+
+<h2>Ready to Pitch Your Startup?</h2>
+
+<button>Apply Now</button>
+<button>Partner With Us</button>
+
+</div>
+
+</body>
+</html>
